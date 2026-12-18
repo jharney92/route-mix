@@ -1,0 +1,2 @@
+# Carryover bounds
+When lots are mixed, some recovery can come from opening stock. Lower bound for current inbound already shipped as recovered is max(0, recovered minus opening). Upper bound is min(recovered, inbound). Divide both by inbound only when it is positive. A target inside the interval above its lower endpoint is unresolved. Trace the lots instead of crediting every outbound shipment to this period.
